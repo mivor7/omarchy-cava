@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.mivor7.cava",
+  "name": "Media & visualizer",
+  "version": "1.1.0",
+  "author": "m",
+  "license": "MIT",
+  "description": "Compact audio visualizer and media control pop-up for the top bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Media & visualizer",
+    "description": "Mini theme-aware equalizer paired with a play/pause button and compact media pop-up",
+    "category": "Audio",
+    "aliases": [
+      "cava",
+      "media",
+      "visualizer",
+      "player"
+    ],
+    "allowMultiple": false
+  }
+}
